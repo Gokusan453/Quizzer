@@ -1,44 +1,35 @@
-# PGM Quiz App
+# Quiz App
 
-Een quiz app voor PGM vakken gebouwd met React Native en Expo.
+A mobile quiz app for PGM courses built with React Native and Expo.
 
-
-## 🚀 Installatie & Starten
+## 🚀 Installation & Running
 
 ```bash
 npm install
 npx expo start
 ```
 
-
 ## 🔐 Test Account
 
-```
+```txt
 Email: test@test.com
 Password: Test123
 ```
 
-
-
 ## 📱 Features
 
-- Authenticatie 
-- Vakken overzicht
-- Meerdere quizen
-- Meerkeuze en input vragen
+- Authentication
+- Course overview
+- Multiple quizzes
+- Multiple-choice and input questions
 - Leaderboard (top 10)
-- Profiel bewerken en avatar wijzigen
-- Geluidseffecten aan/uit
-- Trillingen aan/uit
-
+- Edit profile and change avatar
+- Sound effects on/off
+- Vibrations on/off
 
 ## ✨ Extras
 
-- Achtergrondmuziek aan/uit
-- Moti animaties
+- Background music on/off
+- Moti animations
 
-
-
-## 👤 Auteur
-
-Gökhan Güner - Arteveldehogeschool
+## 👤 Author
