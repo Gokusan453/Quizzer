@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Quizzer",
+    "slug": "quizzer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/QUIZZER.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6B4D8A",
+        "foregroundImage": "./assets/images/QUIZZER.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.gokhan2003.quizzer"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/QUIZZER.png",
+          "imageWidth": 250,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Toegang om je profielfoto te wijzigen",
+          "cameraPermission": "Toegang om foto's te maken"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c4a25653-45a2-4830-ab29-006a90f2883d"
+      }
+    }
+  }
+}
